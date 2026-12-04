@@ -213,7 +213,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
           <p>© {new Date().getFullYear()} One Pack. All Rights Reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <Link href="/privacy-policy" className="hover:text-gray-300 transition-colors">
               Privacy Policy
             </Link>
@@ -221,6 +221,15 @@ export const Footer: React.FC = () => {
             <Link href="/terms-and-conditions" className="hover:text-gray-300 transition-colors">
               Terms & Conditions
             </Link>
+            <span className="text-gray-700">|</span>
+            <a
+              href="https://www.rifad.site"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gray-300 transition-colors"
+            >
+              Website by Muhammed Rifad KP
+            </a>
           </div>
         </div>
 
